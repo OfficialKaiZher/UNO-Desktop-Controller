@@ -1,0 +1,8 @@
+bleak
+pycaw
+psutil
+screen-brightness-control
+pillow
+pyperclip
+pywin32
+pyinstaller
